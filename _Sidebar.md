@@ -1,2 +1,2 @@
 ### Statistics
-1. Standard deviation
+* [Standard Deviation](https://github.com/School-of-AI/maths/wiki/Standard-Deviation)
