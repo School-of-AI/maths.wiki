@@ -24,3 +24,7 @@ x <- c(1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 5)
 
 hist(x, xlab="numbers", breaks=5)
 ```
+
+Refs:
+1) https://en.wikipedia.org/wiki/Histogram
+2) https://www.mathsisfun.com/data/histograms.html
