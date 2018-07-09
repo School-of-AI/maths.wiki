@@ -1,6 +1,9 @@
 ### Stem and Leaf Plot
 
-A stem and leaf plot is a way of summarizing a set of data measured on an interval scale. It is often used in exploratory data analysis to illustrate the major features of the distribution of the data in a convenient and easily drawn form. A stem and leaf plot is similar to a histogram but is usually a more informative display for relatively small data sets (<100 data points). It provides a table as well as a picture of the data and from it we can readily write down the data in order of magnitude, which is useful for many statistical procedures.
+A stem and leaf plot is a way of summarizing a set of data measured on an interval scale.  
+  It is often used in exploratory data analysis to illustrate the major features of the distribution of the data in a convenient and easily drawn form.  
+  A stem and leaf plot is similar to a histogram but is usually a more informative display for relatively small data sets (<100 data points).  
+  It provides a table as well as a picture of the data and from it we can readily write down the data in order of magnitude, which is useful for many statistical procedures.
 
 ________________________________________________________________________________________________________________
 
