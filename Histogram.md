@@ -1,1 +1,18 @@
 ### Histogram
+
+A histogram is an accurate representation of the distribution of numerical data.   
+  It is an estimate of the probability distribution of a continuous variable (quantitative variable).  
+  The bins are usually specified as consecutive, non-overlapping intervals of a variable.  
+  The bins (intervals) must be adjacent, and are often (but are not required to be) of equal size.
+
+
+***
+```
+import matplotlib.pyplot as plt
+
+x = [1,1,2,2,2,2,2,3,3,3,4,4,5]
+_ = plt.hist(x, bins=5)
+_ = plt.xlabel('numbers')
+_ = plt.ylabel('count')
+plt.show()
+```
