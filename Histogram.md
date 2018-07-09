@@ -7,6 +7,7 @@ A histogram is an accurate representation of the distribution of numerical data.
 
 
 ***
+In Python:
 ```
 import matplotlib.pyplot as plt
 
@@ -15,4 +16,11 @@ _ = plt.hist(x, bins=5)
 _ = plt.xlabel('numbers')
 _ = plt.ylabel('count')
 plt.show()
+```
+
+In R:
+```
+x <- c(1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 5)
+
+hist(x, xlab="numbers", breaks=5)
 ```
