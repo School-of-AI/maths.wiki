@@ -18,6 +18,7 @@ _ = plt.ylabel('count')
 plt.show()
 ```
 
+![Histogram](https://github.com/School-of-AI/maths/blob/master/wiki/images/statistics/histogram.png)
 In R:
 ```
 x <- c(1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 5)
